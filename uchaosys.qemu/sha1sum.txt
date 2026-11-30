@@ -1,6 +1,8 @@
 564b618f8ff427f8ebd3291336508537d3d79ba4  bzImage
 39155fada11f3bc30e9efd995342858d09bddf4b  gzcmd.gz.sh
 5508d020a287a2134a47126917d22628c045ea6e  initramfs.cpio.gz
+0e44a4e28f7851adb6809c83a38b6b689179e52c  nist-sts-fast.uzp
+c4f0ec9ecede7b0d2dea35673df5a1be17b077d9  nist-sts-newg.uzp
 bfdf3ee61ba6b3bc49cd1c8f9e6f4de16b529d37  practrand_rng_test.uzp
 415ce383d132c1872035b8395a0826d035117161  start.sh
 efc2799e21dffc583800fd30e56aedaa3b0900e9  uckaos.uzp
@@ -8,5 +10,5 @@ fe379729a03a465bce948ce76daa5c4169abe22a  umkaos32.uzp
 90cbadf202d6276ab07a2db67b7f9340430238b0  uqemu-aarch64-static.uzp
 386092d2585940d638635ea865f6e1f5dfd7daa8  uqemu-system-x86_64-roms.tgz
 713d55951d649b4cb3233a4c865b497a5d5c19a7  uqemu-system-x86_64.uzp
-be2282bd054ac74f085d0685ce65a179fb138456  uzpack
+257cbaf53740ce48f5b45c5f0c01502cd86299f2  uzpack
 c24505fa639eafbaf8ed988c8b0cf2fdcea647c8  uzpexec
