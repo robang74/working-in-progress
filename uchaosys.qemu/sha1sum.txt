@@ -2,6 +2,7 @@
 39155fada11f3bc30e9efd995342858d09bddf4b  gzcmd.gz.sh
 5508d020a287a2134a47126917d22628c045ea6e  initramfs.cpio.gz
 0e44a4e28f7851adb6809c83a38b6b689179e52c  nist-sts-fast.uzp
+c53518a061840682310f574956992302b17798bd  nist-sts-ngfl.uzp
 c4f0ec9ecede7b0d2dea35673df5a1be17b077d9  nist-sts-newg.uzp
 bfdf3ee61ba6b3bc49cd1c8f9e6f4de16b529d37  practrand_rng_test.uzp
 415ce383d132c1872035b8395a0826d035117161  start.sh
