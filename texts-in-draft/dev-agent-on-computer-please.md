@@ -9,9 +9,16 @@ It’s a toy. It might vanish.
 
 ### Prompt the agent
 
-- `ac() { while read -p "U> " x; do agent -c "$x"; done; }`
+- `ac() { while read -p x; do agent -c "$x"; done; }`
 - command `ac` to start / continue a conversation
-- `ENTER` to send a prompt
+- `ENTER` to send a prompt, `CTRL`+`c` to exit
+
+### Append in .profile
+
+```sh
+set -o ignoreeof
+ac() { while read -p "U> " x; do echo "A>";agent -c "$x";echo; done; echo; }`
+```
 
 ### Example
 
@@ -202,7 +209,8 @@ chmod +x /tmp/ed; cd /home/user && printf '/e\n/q\n' | AC_AGENT=/tmp/stub/agent 
 agent: no answer (turn_limit)
 
 ~ ⇒ cat /home/user/bin/ac
-
+```
+```sh
 #!/bin/bash
 # ac - chat multi-riga con `agent`
 #
@@ -308,7 +316,8 @@ while :; do
 		buf+=$'\n'$line
 	fi
 done
-
+```
+```console
 ~ ⇒ /home/user/bin/ac
 
 > sto provando lo script che hai creato tu, così vediamo se funziona
@@ -346,6 +355,17 @@ Non ho lanciato `agent` vero per non toccare la conversazione corrente: ho testa
 [deepseek-ai/deepseek-v4.1-flash-1017 · 11.0s · agent -c to follow up]
 
 ^C
-
 ~ ⇒ exit
 ```
+
+### Conclusion
+
+A system AI agent looks impressive and terrifying, both.
+
+- Impressive for the capabilities and the lack of awareness.
+- Terrifying for the vastness and overwhelming speed of changes.
+- A human being takes their time and ends up with a 1-line function.
+- One line seems a little, but it is enough and quick to understand.
+
+I started my career as an IT consultant as the one who wrote a long patch for a script straight in the CVS editor just half hour before the system test without running even a local test or a sanity check on the script. Therefore, I know very well about what I am seeing here.
+
