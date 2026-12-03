@@ -40,7 +40,7 @@ Riemann wasn't unknowing in the terms of Unknown Unknown, the very same knowledg
 
 - The prime numbers set is incomplete like Chernobyl operational manual.
 
-Imagine, you can...  ☺️
+Imagine, you can... ☺️
 
 ---
 
