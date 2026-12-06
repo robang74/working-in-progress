@@ -50,10 +50,16 @@ The uChaoSys embedded system w/ its reduced size static linked x86_64 qemu:
 - [uqemu-system-x86_64-roms.tgz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64-roms.tgz): few ROM files, requested by uQemu
 - [start.sh](https://github.com/robang74/working-in-progress/blob/main/uchaosys.qemu/start.sh): a snapshot of `virt/start.sh` from the uChaoSys repo
 
-The random number genrator testing suite from PractRand and NIST, both operable by command line, and provided in compressed self-extracting x86_64 executable (they requires `gzip` in the `PATH`):
+The two stochastics entropy from CPU/RAM jittering random numbers generators which uChaoSys embedded system is supposed to *sterilise` degrading them as PRNG when running in full synthetic emulation (aka 0°K VM) and still providing different hash/seed at each reboot otherwise:
+
+- [uckaos.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uckaos.uzp): based on the same code running in kernel, ELF64 executable
+- [umkaos32.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/umkaos32.uzp): different code optimised for userland/speed, ELF32 executable
+
+The random numbers generator testing suites from PractRand and NIST, both operable by command line, and provided in `.uzp` format, which requires `gzip` in the `PATH`, compressed self-extracting x86_64 executable:
 
 - [nist-sts-newg.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/nist-sts-newg.uzp): generated from [nist-sts-ng](https://github.com/robang74/nist-sts-ng) repo
 - [practrand_rng_test.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/practrand_rng_test.uzp): generated from [pracrand](https://github.com/robang74/pracrand) repo
+- Other similar files are provided as courtesy, these two above are the suggested ones.
 
 ---
 
