@@ -50,6 +50,11 @@ The uChaoSys embedded system w/ its reduced size static linked x86_64 qemu:
 - [uqemu-system-x86_64-roms.tgz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64-roms.tgz): few ROM files, requested by uQemu
 - [start.sh](https://github.com/robang74/working-in-progress/blob/main/uchaosys.qemu/start.sh): a snapshot of `virt/start.sh` from the uChaoSys repo
 
+The random number genrator testing suite from PractRand and NIST, both operable by command line, and provided in compressed self-extracting x86_64 executable (they requires `gzip` in the `PATH`):
+
+- [nist-sts-newg.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/nist-sts-newg.uzp): generated from [nist-sts-ng](https://github.com/robang74/nist-sts-ng) repo
+- [practrand_rng_test.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/practrand_rng_test.uzp): generated from [pracrand](https://github.com/robang74/pracrand) repo
+
 ---
 
 ### License
