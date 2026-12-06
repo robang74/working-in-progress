@@ -44,10 +44,11 @@ It is a "frankestain" glibc-musl elf64 static binary which has **not** been exte
 
 The uChaoSys embedded system w/ its reduced size static linked x86_64 qemu:
 
-- [bzImage](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/bzImage): the customised Linux kernel (cfr `virt/start.sh` in uChaoSys repo)
+- [bzImage](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/bzImage): the customised Linux kernel, ready-to-boot compressed
 - [initramfs.cpio.gz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/initramfs.cpio.gz): the initial root filesystem (`cpio` further customizable)
 - [uqemu-system-x86_64.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64.uzp): self-extracting executable uQemu
-- [uqemu-system-x86_64-roms.tgz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64-roms.tgz): few ROM files for uQemu
+- [uqemu-system-x86_64-roms.tgz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64-roms.tgz): few ROM files, requested by uQemu
+- [start.sh](https://github.com/robang74/working-in-progress/blob/main/uchaosys.qemu/start.sh): a snapshot of `virt/start.sh` from the uChaoSys repo
 
 ---
 
