@@ -1,12 +1,14 @@
 ## uchaosys.qemu
 
-This folder contains a binary copy of the embedded system (bzImage **v0.6.3** + glib-musl static elf64 uqemu **v0.6.6** + initramfs w/ uchaos .ko & kit **v0.7.0**) provided by sources and compilation recipes available in this project:
+This folder contains a binary copy of the uChaSys experimental embedded system provided by sources and compilation recipes available in this project:
 
-- [github.com/robang74/uchaosys](https://github.com/robang74/uchaosys/tree/v063)
+- [github.com/robang74/uchaosys](https://github.com/robang74/uchaosys)
 
 The project above linked is able to provide the same output in about 20m, depending on the download transfer rate. Unfortunately, these days many GNU repositories are experiencing severe downtime.
 
 Considering that the system footprint is below 2MB, offering a binary sample makes sense independently from the outages. This snapshot is not supposed to be updated often, therefore refers to the above project link.
+
+---
 
 ### Quick start
 
@@ -32,6 +34,22 @@ The `uqemu` system emulator, here provided, supports `microvm` and `q35` machin
 It is a "frankestain" glibc-musl elf64 static binary which has **not** been extensively tested and it was designed for embedded systems in mind, not desktops. However, it passed the self-contained self-hosted test which can be considered the ultimate health check in terms of a self-sufficient static binary: it works also for the embedded systems for which it has been designed for.
 
 **Warning**: the uchaosys v0.7.0 correctly includes the uchaos_dev.ko v0.6.5, despite the two version seems similar they are indipendent. While `ent` is a pseudorandom number sequence test provided by 3rd party, as well as the PractRand suite.
+
+---
+
+### Content
+
+- download base url: `raw.githubusercontent.com/robang74/`
+- folder: `working-in-progress/refs/heads/main/uchaosys.qemu`
+
+The uChaoSys embedded system w/ its reduced size static linked x86_64 qemu:
+
+- [bzImage](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/bzImage): the customised Linux kernel (cfr `virt/start.sh` in uChaoSys repo)
+- [initramfs.cpio.gz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/initramfs.cpio.gz): the initial root filesystem (`cpio` further customizable)
+- [uqemu-system-x86_64.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64.uzp): self-extracting executable uQemu
+- [uqemu-system-x86_64-roms.tgz](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uqemu-system-x86_64-roms.tgz): few ROM files for uQemu
+
+---
 
 ### License
 
