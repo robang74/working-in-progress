@@ -39,6 +39,10 @@ It is a "frankestain" glibc-musl elf64 static binary which has **not** been exte
 
 ### Content
 
+> [!NOTE]
+> 
+> The pre-compiled binaries listed below are not regularly updated compared to their related project development, but they are functional snapshots provided as courtesy for those wishing to test them before evaluating the projects (aka results first approach). Therefore, if they don't fit your expectation, ask for an update or a customised version, if any available or whatever it can be provided.
+
 - download base url: `raw.githubusercontent.com/robang74/`
 - folder: `working-in-progress/refs/heads/main/uchaosys.qemu`
 
@@ -70,7 +74,7 @@ The following are the command line tools that provide the self-extracting execut
 The above tools are the products of the [uzpexec](https://github.com/robang74/uzpexec) repo, which completes in full the uChaoSys suite about build and testing TRNG for common hardware or passthrough virtual machines for which the time counting is fine-grained enough to observe CPU/RAM jittering. Which includes almost all of the widespread modern systems.
 
 > [!NOTE]
->
+> 
 > However, some peculiar customised systems or very basic or very-old microprocessors do not fit the minimum requirements for fully supporting uChaos stochastics RNG. For those systems, the TRNG gently degrades to work as PRNG continuously seeded by timestamps, or in extreme cases (second-only time granularity or worse) as bare simple PRNG. Hence, to not suppose that passing tests implies that any "*customised*" system can provide entropy.
 
 ---
