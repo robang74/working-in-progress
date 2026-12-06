@@ -61,6 +61,18 @@ The random numbers generator testing suites from PractRand and NIST, both operab
 - [practrand_rng_test.uzp](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/practrand_rng_test.uzp): generated from [pracrand](https://github.com/robang74/pracrand) repo
 - Other similar files are provided as courtesy, these two above are the suggested ones.
 
+The following are the command line tools that provide the self-extracting executable in various aspect and format
+
+- [gzcmd.gz.sh](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/gzcmd.gz.sh): specialised for bash and convoluted scripts
+- [uzpack](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uzpack): specialised for ELF binaries or python scripts
+- [uzpexec](https://raw.githubusercontent.com/robang74/working-in-progress/refs/heads/main/uchaosys.qemu/uzpexec): pipe execution and the engine behind `uzpack`
+
+The above tools are the products of the [uzpexec](https://github.com/robang74/uzpexec) repo, which completes in full the uChaoSys suite about build and testing TRNG for common hardware or passthrough virtual machines for which the time counting is fine-grained enough to observe CPU/RAM jittering. Which includes almost all of the widespread modern systems.
+
+> [!NOTE]
+>
+> However, some peculiar customised systems or very basic or very-old microprocessors do not fit the minimum requirements for fully supporting uChaos stochastics RNG. For those systems, the TRNG gently degrades to work as PRNG continuously seeded by timestamps, or in extreme cases (second-only time granularity or worse) as bare simple PRNG. Hence, to not suppose that passing tests implies that any "*customised*" system can provide entropy.
+
 ---
 
 ### License
