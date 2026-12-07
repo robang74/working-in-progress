@@ -79,6 +79,25 @@ The above tools are the products of the [uzpexec](https://github.com/robang74/uz
 
 ---
 
+### Quick test
+
+For testing with [unkernel.dev](https://unkernel.dev), copy (`CTRL-C`) and paste (`CTRL-V`) in console:
+
+```text
+grep -qw base /etc/profile && \\
+nc=--no-check-certificate # base hasn't TLS/SSL support
+wget $nc https://raw.githubusercontent.com/robang74/\\
+working-in-progress/refs/heads/main/uchaosys.qemu/\\
+umkaos-rngtest-wasm.tgz -O-| tar xz && \\
+./umkaos 30 | ./rngtest stdin64
+```
+
+or
+
+- `wget shorturl.ly/Gr-69 -O-| sh -`
+
+---
+
 ### License
 
 - **`(c)`** 2026 – Roberto A. Foglietta &lt;roberto.foglietta@gmail.com&gt;
