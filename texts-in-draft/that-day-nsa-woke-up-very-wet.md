@@ -1,12 +1,14 @@
 ## That day NSA woke up, very wet
 
+- (c) 2026, Roberto A. Foglietta (roberto.foglietta@gmail.com), CC BY-NC-ND 4.0
+
 2026-12-02 -- NSA advises National Security stems (NSS) owners, operators, and vendors to mediately accelerate the transition to post-quantum ptography (PQC). Delaying modernization exposes sitive information, increases costs, and disrupts cical mission systems.
 
 - Peace the frontier, they said!
 
 ---
 
-### History Does Rhymes
+### History Does Rhymespass
 
 The #Bitcoin is safe, it doesn't suffer from that NSA's "problem" thanks to Satoshi choice of adopting the "nipple" curve, the very same nipples that Americans like to censorship... 
 
